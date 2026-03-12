@@ -1,0 +1,20 @@
+{
+  "dev": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-cinecloud-dev-d1881-authRole",
+      "UnauthRoleArn": "arn:aws:iam::836529327319:role/amplify-cinecloud-dev-d1881-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::836529327319:role/amplify-cinecloud-dev-d1881-authRole",
+      "Region": "ap-south-1",
+      "DeploymentBucketName": "amplify-cinecloud-dev-d1881-deployment",
+      "UnauthRoleName": "amplify-cinecloud-dev-d1881-unauthRole",
+      "StackName": "amplify-cinecloud-dev-d1881",
+      "StackId": "arn:aws:cloudformation:ap-south-1:836529327319:stack/amplify-cinecloud-dev-d1881/ab348f70-1c61-11f1-8831-0238c8a697af",
+      "AmplifyAppId": "ddorp285ufu41"
+    },
+    "categories": {
+      "auth": {
+        "cinecloud0884e627": {}
+      }
+    }
+  }
+}
